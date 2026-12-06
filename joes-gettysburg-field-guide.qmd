@@ -1,0 +1,276 @@
+---
+title: "Joe's Gettysburg Field Guide - AI Test"
+subtitle: "One day on the battlefield, in the order the battle happened"
+date: 2026-12-06
+author: "Strategy & Operations Research Staff - The Angry Veteran"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    embed-resources: true
+    number-sections: false
+    theme: cosmo
+bibliography: references.bib
+nocite: |
+  @*
+---
+
+## Tour Intent
+
+The Army writes a commander's intent so people can still make good calls when the plan falls apart. It has three parts: purpose, key tasks, and end state (FM 5-0, 2022, paras 1-59 to 1-62). Here is ours.
+
+**Purpose:** See the whole battle in one day, in the order it happened. Come home knowing why it turned out the way it did, and what the generals could and couldn't see when they made their choices.
+
+**Key tasks:**
+
+1. Follow the story in order: the first day's fight in the morning, the second and third days after lunch.
+2. At each stop, stand where a commander stood and look where he looked.
+3. Be on Little Round Top in good afternoon light, and at the Angle by sunset. These two don't get cut.
+4. Sit down for a real lunch in town at noon.
+5. Incorporate information and insights from the movie Gettysburg
+
+**End state:** By dark, understand the three-day story of the battles. Have one place where the movie got it right and one where it didn't. Nobody is cold, starving, or rushed.
+
+**If the day runs late:** Cut Coster Avenue (stop 5) first, then Warfield Ridge (9), then the Longstreet statue (8).
+
+## The day at a glance
+
+Thirteen stops and lunch, from 7:45 a.m. to sunset on a Thursday. The times include the short drives between stops. Each stop below has **Where**, **What happened**, **Look for**, **They knew then**, and, where it fits, a **Movie link**.
+
+| Time | Stop | Battle day |
+|------|------|------------|
+| 7:45 | 1. McPherson Ridge | July 1 |
+| 8:20 | 2. Railroad Cut | July 1 |
+| 8:50 | 3. Oak Ridge: Peace Light, Iverson's Pits | July 1 |
+| 9:30 | 4. Barlow's Knoll | July 1 |
+| 10:00 | 5. Coster Avenue | July 1 |
+| 10:30 | 6. East Cemetery Hill | July 1–2 |
+| 11:10 | 7. Soldiers' National Cemetery | November 1863 |
+| 12:00 | Lunch in town | — |
+| 1:15 | 8. Virginia Memorial look, then Longstreet statue | July 2 |
+| 1:45 | 9. Warfield Ridge | July 2 |
+| 2:15 | 10. Devil's Den | July 2 |
+| 2:55 | 11. Little Round Top | July 2 |
+| 3:45 | 12. Peach Orchard, Trostle Farm | July 2 |
+| 4:15 | 13. The Angle at sunset | July 3 |
+
+Sunset is around 4:45 p.m., so stop 13 is your last light.
+
+## Stop map
+
+![Stop map: 13 stops and lunch in one day. Positions are approximate.](images/stop-map.svg){fig-alt="Schematic map of Gettysburg showing morning stops 1 to 7 north and west of town, lunch in town, and afternoon stops 8 to 13 along Seminary and Cemetery ridges, with one-way arrows on West Confederate Avenue (south) and Hancock Avenue (north)." width="100%"}
+
+The morning circles the north and west sides of town and ends at the National Cemetery. After lunch, the route runs south along both ridges and finishes looking across the charge field from both ends. This map is a sketch, so use the free park map for driving.
+
+## Morning: July 1, 1863
+
+This was a fight neither army planned. By nightfall the Union army had been beaten west and north of town, but it held the hills to the south, and that ground decided the next two days.
+
+### 1. McPherson Ridge: Buford and Reynolds
+
+**Where:** Pull-off on the Chambersburg Pike (Route 30) at Reynolds Avenue, by the Buford statue.
+
+**What happened:** On the morning of July 1, John Buford's dismounted cavalry slowed Henry Heth's Confederate division as it came east on this road. John Reynolds then arrived with Union infantry. He was killed at the edge of the woods just south of the road while sending the Iron Brigade forward. Those Midwestern regiments held this ridge into the afternoon and paid heavily for it.
+
+**Look for:** Walk south on Reynolds Avenue about 300 yards to the marker where Reynolds fell. Then look back west, the way Heth's men came.
+
+**They knew then:** Buford could see the hills south of town and judged them worth holding. Lee did not know where most of the Union army was, because his cavalry chief, Jeb Stuart, was out of touch. He had told his generals not to start a major fight.
+
+**Movie link:** Sam Elliott's Buford opens the film. His speech about holding the high ground comes from the novel, not from any record of what Buford said.
+
+### 2. The Railroad Cut
+
+**Where:** Continue north on Reynolds Avenue across the pike. The cut is just past it.
+
+**What happened:** North of the pike, Joseph Davis's Mississippi and North Carolina brigade drove back the Union line. Then the 6th Wisconsin and two New York regiments counterattacked. Many of Davis's men jumped into this unfinished railroad bed for cover. The sides were too steep to fire over or climb out of. Union troops lined the edge and took hundreds of prisoners.
+
+**Look for:** Stand at the lip of the cut and look down. You can see how cover became a trap.
+
+**They knew then:** In smoke and noise, the cut looked like protection. Nobody stopped to judge whether they could fight from it. Terrain that hides you can also pin you down.
+
+### 3. Oak Ridge: the Peace Light and Iverson's Pits
+
+**Where:** The Eternal Light Peace Memorial lot on Mummasburg Road. Then walk or drive a short way down Doubleday Avenue to the open Forney field.
+
+**What happened:** In early afternoon, Robert Rodes's division came down from Oak Hill. Alfred Iverson's North Carolina brigade marched across the Forney field toward a stone wall it could not see behind. Union infantry hidden at the wall stood up and fired at close range. Hundreds of men fell almost in a straight line. They were buried in trenches on the field, which locals came to call Iverson's Pits. Iverson was not up with his brigade during the attack.
+
+**Look for:** The Peace Light was dedicated by Franklin Roosevelt in 1938, at the 75th-anniversary reunion of Union and Confederate veterans. From it, look down to the Forney field. The graves there are unmarked, so treat that ground as a burial site.
+
+**They knew then:** No one scouted ahead of the brigade, so no one warned it about the men at the wall. In modern terms, the brigade advanced without a security screen.
+
+### 4. Barlow's Knoll
+
+**Where:** Barlow's Knoll parking on Harrisburg Road, north of town.
+
+**What happened:** The Union XI Corps came north of town to meet Ewell's Confederates arriving from the north. General Francis Barlow pushed his division forward onto this knoll, ahead of the rest of the line. Jubal Early's division came in from the northeast and hit the exposed knoll from front and flank. The line collapsed, Barlow was badly wounded, and the corps fell back through the streets.
+
+**Look for:** How small the rise is, and how open it is to the northeast, the direction Early came from.
+
+**They knew then:** Barlow wanted the higher ground. He did not know a fresh Confederate division was about to arrive on his flank. Watch for the same pattern this afternoon at the Peach Orchard.
+
+**Story check:** Confederate General John B. Gordon later wrote that he found Barlow wounded and helped him, and that the two met again as friends years later. Historians doubt much of it. It is a good example of a war story that grew with retelling.
+
+### 5. Coster Avenue: the brickyard fight
+
+**Where:** In town, Coster Avenue off North Stratton Street. Small lot.
+
+**What happened:** Late in the afternoon, Colonel Charles Coster's brigade was sent out to cover the XI Corps retreat. It made a stand in a brickyard here and was overrun by Louisiana and North Carolina troops. It bought time for the rest of the corps to reach Cemetery Hill.
+
+**Look for:** The large painted mural of the brickyard fight. Nearby on Stratton Street is the monument to Sergeant Amos Humiston of the 154th New York. He was found dead holding a photograph of his three children. A newspaper campaign identified him months later, and the publicity helped start an orphanage in Gettysburg for soldiers' children.
+
+**They knew then:** Coster's men were sent forward to buy time, not to win. Delaying actions like this one rarely get monuments, but this one let the corps get away.
+
+### 6. East Cemetery Hill and the cemetery gatehouse
+
+**Where:** East Cemetery Hill parking off Baltimore Pike. The arched Evergreen Cemetery gatehouse is across the road. Evergreen is a private, active cemetery, so check its gate hours.
+
+**What happened:** By evening, the beaten Union troops rallied here on high ground, with guns placed among the graves. Lee sent Ewell an order to take the hill "if practicable." Ewell judged his men too spent and the hill too strong, and he did not attack. The next evening, July 2, Louisiana and North Carolina troops charged up this east face. They briefly reached the Union guns before being driven back.
+
+**Look for:** Stand by the guns and look north toward town, the ground Ewell would have had to cross. At the gatehouse, find the statue of Elizabeth Thorn. Her husband, the caretaker, was away in the army. She stayed, about six months pregnant, and afterward dug graves for dozens of soldiers in the July heat.
+
+**They knew then:** Ewell had served under Stonewall Jackson, who gave very specific orders. Lee's order left the choice to Ewell. In modern terms it was close to a mission order: a goal and freedom to act on it. It went to a general used to being told exactly what to do. Whether he should have attacked is still argued.
+
+**Movie link:** The film has General Trimble storming to Lee about Ewell's refusal. Trimble's frustration is on record, but the scene is shaped for drama.
+
+Before you leave, look west toward Seminary Ridge. That night Lee's army camped there, while the Union army dug in on this hill. Then drive a few minutes to the National Cemetery entrance on Taneytown Road.
+
+### 7. Soldiers' National Cemetery
+
+**Where:** Cemetery entrance on Taneytown Road, a few minutes from stop 6.
+
+**What happened:** The cemetery was created for the Union dead and dedicated on November 19, 1863. Lincoln spoke for about two minutes, after a two-hour speech by Edward Everett.
+
+**Look for:** The graves set in a semicircle by state, around the Soldiers' National Monument. Exactly where Lincoln stood is debated. Photo research suggests a spot nearer the Evergreen Cemetery fence than the plaque in the national cemetery.
+
+## Lunch: noon to 1:00
+
+Lunch falls in the right place: the town sits between the first day's ground and the second day's.
+
+**First choice: the Springhouse Tavern at the Dobbin House,** 89 Steinwehr Avenue, a few minutes from the cemetery. The tavern is in the cellar of a house built in 1776, with natural springs and two fireplaces ([Destination Gettysburg](https://destinationgettysburg.com/?p=12925)). The menu runs to sandwiches, salads, steak, homemade soups, and seasonal pies ([AAA](https://aaa.com/tripcanvas/restaurant/springhouse-tavern-at-the-dobbin-house-AA43078)). It's open daily, but it takes no reservations, so arrive right at noon ([dobbinhouse.com](https://www.dobbinhouse.com/)).
+
+**If you're running behind: the Lincoln Diner,** 32 Carlisle Street, just north of the town square. It's a classic diner that has been in town since 1955, open daily 7 a.m. to 9 p.m. ([Destination Gettysburg](https://destinationgettysburg.com/?p=92600)). It's the fastest sit-down meal in town.
+
+**If you'd like a pint: the Garryowen Irish Pub,** 126 Chambersburg Street, Irish-owned and open for lunch and dinner seven days a week ([MapQuest](https://startpage.mapquest.com/us/pennsylvania/garryowen-irish-pub-416332143)). One older listing says guests must be 21 or over.
+
+All three are local, not chains. Winter hours can change, so call ahead the week of your trip.
+
+## Afternoon: July 2 and 3, 1863
+
+The afternoon follows Lee's two great attacks: the hammer blow on the Union left on July 2, then the charge at the Union center on July 3. Start on the Confederate side and end on the Union line.
+
+### 8. Pitzer Woods: the Longstreet statue
+
+**Where:** West Confederate Avenue, at the Longstreet statue in Pitzer Woods. On the way south, pull over at the Virginia Memorial for five minutes. Look east across the open mile that Pickett's, Pettigrew's, and Trimble's men crossed on July 3. You'll see the same field from the other end at sunset.
+
+**What happened:** Lee ordered James Longstreet's corps to attack the Union left on July 2. Longstreet argued for swinging around the Union flank instead, and Lee said no. The approach march took most of the day, including a countermarch to stay out of sight of the Union signal station on Little Round Top. The attack did not start until about 4 p.m.
+
+**Look for:** Unusually, the statue stands at ground level with no pedestal, so you meet Longstreet eye to eye.
+
+**They knew then:** Lee's plan rested on an early-morning scouting report that put the Union left near the Emmitsburg Road. By afternoon the ground had changed, as you will see at stop 12.
+
+**Story check:** After the war, Longstreet became a Republican and criticized Lee. Southern writers then blamed him for the loss, and historians reject much of that blame today. The film's sympathetic Longstreet, played by Tom Berenger, is closer to modern scholarship than to those postwar accounts.
+
+### 9. Warfield Ridge: the attackers' view
+
+**Where:** South Confederate Avenue, at the Texas and Alabama monuments.
+
+**What happened:** John Bell Hood's division stepped off from this ridge. Hood was wounded early, and his brigades drifted apart in the broken ground. Some went toward Devil's Den. William Oates's 15th Alabama went over Big Round Top toward Little Round Top. Oates's men had marched a long way that day and were short of water.
+
+**Look for:** Face east. The two Round Tops are on your right and the rocks of Devil's Den are ahead. This is the ground as the attackers saw it, the reverse of the usual tourist view.
+
+**They knew then:** Hood asked to go around the Round Tops instead of over them and was refused. From this ridge he could not see how few Union troops were on Little Round Top.
+
+### 10. Devil's Den
+
+**Where:** Devil's Den parking area.
+
+**What happened:** Texans, Alabamians, and Georgians fought Union infantry and a New York battery through these boulders. By evening the Confederates held the Den, and their sharpshooters fired from it at Little Round Top.
+
+**Look for:** The "sharpshooter's home," a stone nook between two boulders on the side facing Little Round Top. Alexander Gardner's famous photograph shows a dead Confederate there. In the 1970s, photo historian William Frassanito showed that the photographers had moved the body from another spot and posed it with a rifle. The camera could lie even in 1863.
+
+**They knew then:** In these rocks a soldier could see a few yards. Commanders could not see their own units, let alone the enemy's.
+
+### 11. Little Round Top
+
+**Where:** Little Round Top parking, rebuilt when the hill reopened in 2024 after a two-year rehabilitation.
+
+**What happened:** As Hood's attack began, Union engineer Gouverneur Warren found the hill almost empty and sent for help. Strong Vincent's brigade arrived just in time to hold the southern slope, and Vincent was mortally wounded. On the far left, Joshua Chamberlain's 20th Maine held against the 15th Alabama and finished with a downhill bayonet charge. On the summit, Colonel Patrick O'Rorke, General Stephen Weed, and Lieutenant Charles Hazlett were all killed bringing up more men and guns.
+
+**Look for:**
+
+- Warren's statue on the summit rock, looking west
+- The 140th New York monument, where visitors have rubbed O'Rorke's bronze nose shiny for luck
+- The trail down to the 20th Maine monument on the south slope
+
+**They knew then:** From here, Warren could see what Meade's headquarters could not: the hill controlled the Union left, and nobody was holding it. Modern doctrine calls this key terrain.
+
+**Movie link:** Jeff Daniels' Chamberlain and the charge are real. Chamberlain's brother Tom was there. Sergeant Kilrain is fiction, from the novel.
+
+### 12. The Peach Orchard and Trostle Farm
+
+**Where:** Wheatfield Road west to the Peach Orchard, then United States Avenue to the Trostle barn.
+
+**What happened:** On July 2, Union General Dan Sickles moved his corps forward to the higher ground at the Peach Orchard without Meade's approval. His new line made an angle that could be hit from two sides, and Longstreet's attack broke it. Near the Trostle barn, a cannonball shattered Sickles' right leg, which was amputated. The 9th Massachusetts Battery fought at close range by the barn to buy time.
+
+**Look for:** The shell hole in the barn's brick end wall. At the Peach Orchard, look west to see why Sickles wanted this ground, and look around to see how exposed it was. Sickles' leg is on display today at the National Museum of Health and Medicine in Maryland. He donated it himself.
+
+**They knew then:** Historians still argue whether Sickles wrecked Lee's plan or nearly lost the battle. Either way, he broke Meade's line. It is the clearest case on the field of the question modern doctrine calls disciplined initiative: when should a subordinate act on his own?
+
+### 13. The charge: the Angle at sunset
+
+**Where:** From the Trostle barn, continue east on United States Avenue and turn left (north) onto Hancock Avenue, which follows the park's one-way tour direction. Park at the High Water Mark and take the short path to the stone wall at the Angle. Look west across the field you saw from the Virginia Memorial before stop 8, now as the defenders saw it. Aim to reach the wall by 4:30.
+
+**What happened:** On July 3, after a long artillery bombardment, about 12,500 Confederates under George Pickett, James Pettigrew, and Isaac Trimble crossed this open ground toward the Union center. The fences along the Emmitsburg Road held them under fire. A few hundred men under Lewis Armistead crossed the wall at the Angle, and Armistead was mortally wounded near the Union guns. On the Union side, Winfield Hancock was wounded that afternoon. Roughly half the attackers became casualties.
+
+**Look for:**
+
+- The Virginia Memorial on the far ridge, a mile west
+- The Emmitsburg Road fence line, halfway across
+- The copse of trees and the stone wall
+- The marker where Armistead fell
+- The guns of Alonzo Cushing's battery. Cushing was killed here and received the Medal of Honor in 2014.
+
+**They knew then:** The Confederate gunners could not see how much damage their bombardment had done through all the smoke. Union guns went quiet partly to save ammunition, and the Confederates read that as success. Modern staffs call this battle damage assessment, and here it went wrong.
+
+**Movie link:** Armistead raising his hat on his sword, Garnett riding into the attack despite an injury, and the Armistead–Hancock friendship all come from the historical record.
+
+## The movie vs. the record
+
+*Gettysburg* (1993) is faithful to its source, Michael Shaara's novel *The Killer Angels*. The novel is good history in most places and invention in a few. Here is how to tell them apart on the ground.
+
+| In the film | What the record shows |
+|-------------|-----------------------|
+| Buford's speech about holding the high ground | His judgment is real; the words are the novelist's |
+| Chamberlain and the 20th Maine save the Union left | The charge happened, but Vincent, Warren, O'Rorke and others mattered as much. The story's fame owes a lot to Chamberlain's own postwar writing and to the novel. |
+| Sergeant Buster Kilrain | Fictional |
+| Longstreet argues against Lee's plans | A real disagreement, but known mostly from Longstreet's own postwar account |
+| Armistead and Hancock as old friends | Real; they served together in the prewar army |
+| "Pickett's Charge" | Pickett led only about a third of the attackers. The rest were Pettigrew's and Trimble's men, many of them North Carolinians, who got less credit afterward. |
+| Jeb Stuart missing until July 2 | Real, and it cost Lee badly on July 1 |
+
+## December practical notes
+
+- **Daylight:** Sunset is around 4:45 p.m. Do the outdoor stops first, and save anything indoors for after dark.
+- **Museum & Visitor Center:** Last winter it ran 9 a.m. to 4 p.m. daily from December through February, closing on Christmas and New Year's Day ([source](https://cwrteasternpa.org/news/2024/11/22/gettysburg-nmp-museum-amp-visitor-center-to-begin-winter-hours)). Confirm this year's hours at nps.gov/gett or (717) 334-1124 before you go.
+- **Bare trees help:** With the leaves down, you can see across the field much as the soldiers did. Summer visitors miss many of these sightlines.
+- **Footwear:** The Wheatfield, the charge fields, and the slopes of Devil's Den get muddy or icy. Wear boots.
+- **Evergreen Cemetery** (stop 6) is private and still in use. Check its gate hours, and be respectful near active graves.
+- **Optional guide:** If you'd like an expert along for part of the afternoon, a Licensed Battlefield Guide will ride in your car for 2 or 3 hours. Book ahead. The fee is set by the park, and tips are extra ([booking info](https://www.greetwell.com/us/direct/explore-gettysburg-battlefield-private-car-tour)).
+- **One-way roads:** West Confederate Avenue runs one way, southbound, from McMillan Woods south ([NPS](https://www.nps.gov/gett/learn/news/line-painting.htm)). The park's tour route runs north on Hancock Avenue ([NPS tour text](https://www.nps.gov/npgallery/GetAsset/a7078609-4b12-4542-a683-9d7116f10ec0/alttext.txt)). The afternoon order follows that flow, so you never double back. Check the arrows on the free park map in case anything has changed.
+
+## If you want more
+
+- Stephen W. Sears, *Gettysburg* (2003): the best single-volume account
+- Allen C. Guelzo, *Gettysburg: The Last Invasion* (2013): strong on the soldiers' experience
+- Harry W. Pfanz, *Gettysburg: The First Day* and *Gettysburg: The Second Day*: stop-by-stop detail
+- William A. Frassanito, *Gettysburg: A Journey in Time* (1975): the battlefield photographs, then and now, including the Devil's Den story
+- Carol Reardon, *Pickett's Charge in History and Memory* (1997): how the charge's story was built after the war
+
+## About this AI test
+
+This guide was built over two sessions (9 November and 6 December 2026) with the Strategy & Operations Research Staff, an AI analyst using Claude and US Army doctrine. It started as a two-half-day plan, was cut to one day with a local lunch, and was then corrected for the park's one-way roads after the user caught the problem. Practical facts (hours, roads, restaurants) were checked against the web sources below on 6 December 2026; history is the staff's summary and should be checked against the reading list.
+
+## Works cited
+
+::: {#refs}
+:::
