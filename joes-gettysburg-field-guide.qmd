@@ -1,5 +1,5 @@
 ---
-title: "Joe's Gettysburg Field Guide - AI Test"
+title: "Gettysburg Field Guide - AI Test"
 subtitle: "One day on the battlefield, in the order the battle happened"
 date: 2026-12-06
 author: "Strategy & Operations Research Staff - The Angry Veteran"
